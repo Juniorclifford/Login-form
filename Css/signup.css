@@ -1,0 +1,22 @@
+.wrapper .form-box.register{
+    right: 0;
+     padding: 0 20px 10px 50px;
+}
+.wrapper .info-text.register{
+    left: 0;
+    text-align: left;
+        padding: 0 150px 70px 20px;
+
+}
+.wrapper .bg-animate2{
+    position: absolute;
+    top:100%;
+    left: 250px;
+    width: 850px;
+    height: 700px;
+    background:  #081b29 ;
+    border-top: 3px solid #0ef;
+     background:linear-gradient(45deg,#0ef, #081b29 );
+    transform: rotate(-11deg) skewY(-41deg);
+    transform-origin: bottom left;
+}
